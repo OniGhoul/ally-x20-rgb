@@ -16,7 +16,7 @@ Contrôleur natif des anneaux RGB des joysticks et de la LED du bouton Xbox pour
 - **Zéro patch noyau requis** : communique directement avec l'interface HID (`0B05:1B4C`) via le service `root` de Decky Loader, compatible avec les derniers noyaux SteamOS (`7.2.15+`).
 - **Persistance automatique** : sauvegarde les réglages et les réapplique automatiquement au démarrage et au réveil de veille.
 
-## Installation (sans terminal)
+## Installation
 
 1. Téléchargez la dernière archive **`Ally-X20-RGB-DeckyPlugin.zip`** depuis l'onglet **[Releases](../../releases)**.
 2. Placez l'archive dans le dossier **`Downloads`** de votre console.
