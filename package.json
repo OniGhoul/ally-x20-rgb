@@ -1,0 +1,7 @@
+{
+  "name": "ally-x20-rgb",
+  "version": "1.0.0",
+  "description": "Contrôle des anneaux RGB et du bouton Xbox pour ROG Xbox Ally X20",
+  "author": "Custom",
+  "license": "MIT"
+}
